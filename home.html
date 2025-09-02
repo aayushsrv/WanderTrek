@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderTrek - Explore the World</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ================== NAVBAR ================== -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="WanderTrek Logo">
+      <span>WanderTrek</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <!-- 🔹 Logo + Brand Name Group -->
+    <div class="hero-brand">
+      <img src="logo.png" alt="WanderTrek Logo" class="hero-logo">
+      <h1 class="hero-title">WanderTrek</h1>
+    </div>
+
+    <p>Your journey to breathtaking destinations starts here.</p>
+    <a href="#packages" class="btn">Explore Packages</a>
+  </div>
+</section>
+
+
+
+  <!-- ================== DESTINATIONS ================== -->
+  <section id="destinations" class="section">
+    <h2>Popular Destinations</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://www.envoyage.com/sites/default/files/styles/full_size/public/Dest_Paris_Landing.jpg?itok=y9V2vJXd" alt="Paris">
+        <a href="https://bucketlistbums.com/single-post/paris/" class="Paris"> <h3>Paris</h3></a>
+      </div>
+      <div class="card">
+        <img src="https://ic.pics.livejournal.com/pushpitha/50334853/1574655/1574655_800.jpg" alt="Maldives">
+        <a href="https://jyoshankar.com/2023/09/the-ultimate-travel-guide-to-the-maldives/" class="Maldives"> <h3>Maldives</h3></a>
+      </div>
+      <div class="card">
+        <img src="https://travelogyindia.b-cdn.net/blog/wp-content/uploads/2016/06/Tibet.jpg" alt="Himalayas">
+        <a href="https://jyoshankar.com/2023/09/the-ultimate-travel-guide-to-the-maldives/" class="Himalayas"> <h3>Himalayas</h3></a>
+      </div>
+      <div class="card">
+        <img src="https://www.vacationkids.com/hs-fs/hubfs/2019-06-17_144241.jpeg?width=772&name=2019-06-17_144241.jpeg" alt="Bali">
+        <a href="https://bali.com/" class="Bali"> <h3>Bali</h3></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== PACKAGES ================== -->
+  <section id="packages" class="section">
+    <h2>Adventure Packages</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Trekking Expedition</h3>
+        <p>5 Days | ₹39,999</p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+      <div class="card">
+        <h3>Safari Adventure</h3>
+        <p>3 Days | ₹31,999</p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+      <div class="card">
+        <h3>Scuba Diving</h3>
+        <p>4 Days | ₹48,999</p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== ABOUT ================== -->
+  <section id="about" class="section about">
+    <h2>About WanderTrek</h2>
+    <p>
+      At WanderTrek, we believe travel is not just about reaching a place, but about experiencing
+      the adventure along the way. Our mission is to make your journeys memorable, exciting, and safe.
+    </p>
+  </section>
+
+  <!-- ================== TESTIMONIALS ================== -->
+  <section id="testimonials" class="section">
+    <h2>What Our Travelers Say</h2>
+    <div class="cards">
+      <div class="card">
+        <p>“WanderTrek gave me the best adventure of my life! Highly recommend.”</p>
+        <h4>- Aniket Kumar</h4>
+      </div>
+      <div class="card">
+        <p>“Affordable and well-organized trips. Perfect for solo travelers.”</p>
+        <h4>- Tushar K</h4>
+      </div>
+      <div class="card">
+        <p>“Loved every moment. Great destinations, amazing support.”</p>
+        <h4>- Kumar Aditya</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================== CONTACT ================== -->
+  <section id="contact" class="section contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ================== FOOTER ================== -->
+  <footer>
+    <p>© 2025 WanderTrek | All Rights Reserved</p>
+    <div class="socials">
+      <a href="#">🌍</a>
+      <a href="#">📷</a>
+      <a href="#">✉️</a>
+    </div>
+  </footer>
+
+</body>
+</html>
